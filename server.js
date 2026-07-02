@@ -7,7 +7,8 @@ const cors = require('cors')
 
 app.use(cors({
   origin:["http://localhost:5173",
-    "https://blitz-cube-frontend.vercel.app"
+    "https://blitzcube.vercel.app/",
+    "https://blitzcube.vercel.app"
   ]
 
 
